@@ -5,19 +5,13 @@ Many of the articles here originated on John Sundell's [Swift Tips](https://gith
 
 ## Contents
 
+### General hints and tips
+
 [[Enabling static dependency injection]]
 
 [[Using where with for-loops]]
 
 [[Extending optionals]]
-
-[[Async Testing]]
-
-[[Fetch a CoreData entity by id:]]
-
-[[Dispatch after]]
-
-[[Defaults settings]]
 
 [[State Restoration]]
 
@@ -25,27 +19,40 @@ Many of the articles here originated on John Sundell's [Swift Tips](https://gith
 
 [[Random numbers]]
 
-[[Thread safe arrays]]
-
-[[Increasing tap area of a UIButton]]
-
-[[Dispatch Groups]]
-
-[[Age from date]]
+### Core Data
+[[Fetch a CoreData entity by id:]]
 
 [[Core Data threading]]
 
+### User interface
+
+[[Increasing tap area of a UIButton]]
+
+### Dates, times and calendars
+
+[[Age from date]]
+
+### Asynchronous programming
+[[Dispatch after]]
+
+[[Core Data threading]]
+
+[[Waiting for multiple async tasks to finish]]
+
+[[Async Testing]]
+
 
 ## Links
-### Tips and tricks
-[SwiftTips · GitHub](https://github.com/JohnSundell/SwiftTips/blob/master/README.md?utm_campaign=iOS%2BDev%2BWeekly&utm_medium=email&utm_source=iOS%2BDev%2BWeekly%2BIssue%2B349)
-
-https://www.swiftbysundell.com/posts/type-safe-identifiers-in-swift
+Top links that you should bookmark
 
 ### Date Formats
+Never have to look up the ISO number for the date formatting syntax again: 
  [nsdateformatter.com](http://nsdateformatter.com)
 
 ### Swift codable 🐟
+The ultimate guide to parsing JSON in Swift
 [http://swiftjson.guide](http://swiftjson.guide)
 
-#code/cocoa/tips-and-tricks  #contents
+### Tips and tricks
+Many of these hints originated here: 
+[SwiftTips · GitHub](https://github.com/JohnSundell/SwiftTips/blob/master/README.md?utm_campaign=iOS%2BDev%2BWeekly&utm_medium=email&utm_source=iOS%2BDev%2BWeekly%2BIssue%2B349)
