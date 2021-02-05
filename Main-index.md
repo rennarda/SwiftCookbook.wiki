@@ -43,6 +43,8 @@ Many of the articles here originated on John Sundell's [Swift Tips](https://gith
 
 [[Thread safe properties]]
 
+[[Cancel an async task before it runs]]
+
 ## Links
 Top links that you should bookmark
 
