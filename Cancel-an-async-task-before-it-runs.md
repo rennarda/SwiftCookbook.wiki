@@ -22,8 +22,3 @@ For instance, if you want to call an API as the user is typing, you don't want t
     }
 
 ```
-
-
-
-<#T##DispatchTime#>) {
-        <#code#>
