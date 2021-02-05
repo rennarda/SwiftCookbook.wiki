@@ -41,6 +41,7 @@ Many of the articles here originated on John Sundell's [Swift Tips](https://gith
 
 [[Async Testing]]
 
+[[Thread safe properties]]
 
 ## Links
 Top links that you should bookmark
