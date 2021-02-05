@@ -24,10 +24,12 @@ This is the main table of contents.
 
 [Call an API whenever the user types something](Cancel-an-async-task-before-it-runs) but without spamming
 
-### Core Data
+### Persistence and Core Data
 [[Fetch a CoreData entity by id:]]
 
 [[Core Data threading]]
+
+[[A property wrapper that saves to user defaults]]
 
 ### User interface
 
