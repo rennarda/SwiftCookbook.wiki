@@ -19,6 +19,10 @@ Many of the articles here originated on John Sundell's [Swift Tips](https://gith
 
 [[Random numbers]]
 
+### Networking
+
+[Call an API whenever the user types something](Cancel-an-async-task-before-it-runs) but without spamming
+
 ### Core Data
 [[Fetch a CoreData entity by id:]]
 
