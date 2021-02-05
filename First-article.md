@@ -3,7 +3,6 @@ This is the first article
 # Cocoa Tips and Tricks
 
 ## Contents
-[[& Operator]]
 
 [[Enabling static dependency injection]]
 
