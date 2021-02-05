@@ -11,29 +11,13 @@ Many of the articles here originated on John Sundell's [Swift Tips](https://gith
 
 [[Extending optionals]]
 
-[[Dropping suffixes from method names to support multiple arguments]]
-
-[[Tuples for UI state]]
-
-[[Accessing the clipboard from a Swift script]]
-
-[[Using "then" as an external parameter label for closures]]
-
-[[Command line arguments]]
-
 [[Async Testing]]
-
-[[Force orientation]]
 
 [[Fetch a CoreData entity by id:]]
 
 [[Dispatch after]]
 
-[[Stop Playground Execution]]
-
 [[Defaults settings]]
-
-[[Layout Driven UI]]
 
 [[State Restoration]]
 
