@@ -1,6 +1,6 @@
 Use a `DispatchWorkItem` to create a block that you can then cancel if you decide you don't want to run it. 
 
-For instance, if you want to call an API as the user is typing, you don't want to repeatedly call it every time they type a character. Instead, prepare a work item to make the API request, dispatch it after a short delay, and cancel it if the user types any more characters. eg: 
+For instance, you want to call an API as the user is typing, but you don't want to repeatedly call it every time they type a character. Instead, prepare a work item to make the API request, dispatch it after a short delay, and cancel it if the user types any more characters. eg: 
 
 ``` swift 
     private var apiQueue = DispatchQueue(label: "APIQueue", qos: .userInitiated)
