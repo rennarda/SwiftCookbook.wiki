@@ -1,4 +1,3 @@
-# Async Testing
 Write a unit test that needs to wait for a long running task to complete
 
 ``` swift
