@@ -1,5 +1,5 @@
 # Async Testing
-This is how you write a unit test that needs to wait for a long running task to complete
+Write a unit test that needs to wait for a long running task to complete
 
 ``` swift
 let expect = expectation(description: "...")
