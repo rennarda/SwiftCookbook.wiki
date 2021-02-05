@@ -4,11 +4,6 @@ This collection of tips and tricks originated from my personal notes, and most o
 
 This is the main table of contents. 
 
-This is the main index. All articles should be linked from here.
-
-Many of the articles here originated on John Sundell's [Swift Tips](https://github.com/JohnSundell/SwiftTips/blob/master/README.md) repo.
-
-
 ## Contents
 
 ### General hints and tips
