@@ -1,6 +1,7 @@
-This is the first article
+This is the main index. All articles should be linked from here.
 
-# Cocoa Tips and Tricks
+Many of the articles here originated on John Sundell's [Swift Tips](https://github.com/JohnSundell/SwiftTips/blob/master/README.md) repo.
+
 
 ## Contents
 
@@ -49,7 +50,6 @@ This is the first article
 [[Age from date]]
 
 [[Core Data threading]]
-
 
 
 ## Links
